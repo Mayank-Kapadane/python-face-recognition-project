@@ -8,22 +8,22 @@ A real-time Face Recognition System built with Python and OpenCV that can detect
 
 ### Main Menu
 
-![Main Menu](./images/main-menu.png)
+![Main Menu](./images/main_menu.png)
 
 ### Student Registration
 
-![Student Registration](images/student-registration.png)
+![Student Registration](./images/student_meng.png)
 
 
 ### Attendance Management
 
-![Attendance Management](images/attendance-management.png)
+![Attendance Management](images/attendance.png)
 
 (Silly Speling Mistake, Please Ignore: "Attendace" instead of "Attendedance" 😅 )
 
 ### Real-Time Recognition
 
-![Real-Time Recognition](images/face-recognition.png)
+![Real-Time Recognition](images/face_recog.png)
 
 ---
 
