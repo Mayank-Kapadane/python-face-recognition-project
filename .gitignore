@@ -1,0 +1,12 @@
+data/
+activate_env.ps1
+check_connection.py
+data2.csv
+data3.csv
+help.py
+LBP_image.png
+problem_soln_1.py
+read_1flow.md
+remining.txt
+.env
+__pycache__/
